@@ -3,6 +3,8 @@
 Rally Cross (989 Studios, 1997), statically recompiled for the TrimUI Brick. Deadstation 1.0.0 or newer hosts it when the game's Core
 is set to it: Deadstation's menu, Options and Recomp Store stay Deadstation's, and this module is the game.
 
+<img width="1024" height="768" alt="Rally Cross (USA) recomp 19761108-052158 31" src="https://github.com/user-attachments/assets/57033838-28f6-4edd-9848-eb7a58656d84" />
+
 ## Supported Formats
 
 | Region | Format | SHA-1 |
