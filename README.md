@@ -14,8 +14,8 @@ The SHA-1 is the CHD header's, shown by `chdman info` as **SHA1**. Other images 
 
 ## Features
 
-- **Resolution:** always the screen's own: the Brick's 1024x768, an H700's (the RG40XXH's 640x480), from VRAM at twice the
-  PlayStation's.
+- **Resolution:** always the largest 4:3 picture the screen holds: all of the Brick's 1024x768 and the RG40XXH's 640x480,
+  640x480 in the middle of the RG SP's 720x480; from VRAM at twice the PlayStation's.
 - **Shadows:** each car's own shape cast along the sun onto the ground, following its rises and dips (the track's heightfield), in place of the game's box under the car; each spot darkened once.
 - **60 frames a second, all of it the game:** in a one-player race the physics, controls and camera run every vertical blank and every one is a whole new frame, with the game at its true speed. Decisions (the AI's, the clock's) and a wheel's spin keep the game's own rate. The physics' helpers and the ground's height are host code, to the unit what the game's give.
 - **Medium High:** a camera between Medium and Far, higher and looking down the road, in the pause menu's Camera page.
