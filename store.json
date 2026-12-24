@@ -1,5 +1,5 @@
 {
-  "description": "Rally Cross (989 Studios, 1997), recompiled for the TrimUI Brick.",
+  "description": "Rally Cross (989 Studios, 1997), recompiled for the TrimUI Brick and the Anbernic H700 handhelds.",
   "formats": [
     {
       "format": "CHD",
@@ -9,7 +9,7 @@
   ],
   "features": [
     "60 fps races",
-    "Resolution up to 1024x768",
+    "The largest 4:3 picture the screen holds",
     "Medium High camera",
     "HUD toggles",
     "Car shadows",
@@ -17,10 +17,8 @@
     "Remappable controls"
   ],
   "changelog": [
-    "Same pace as the emulator: 59.85 Hz.",
-    "Sound is never stretched, and no longer tied to the frame rate.",
-    "CD music reads ahead, so it can't run out.",
-    "A shorter feature list."
+    "The Anbernic H700 handhelds (the RG40XXH, the RG SP)",
+    "Always the largest 4:3 picture the screen holds: the Resolution setting removed"
   ],
   "repo": "https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross"
 }

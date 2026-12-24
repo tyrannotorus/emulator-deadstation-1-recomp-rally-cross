@@ -4594,20 +4594,10 @@ struct Registration
 } registration;
 }
 
-// Resolution: the game's frames drawn by the presenter's Vulkan at this size, the display scaling it to the panel; VRAM at twice
-// the PlayStation's but at 320 x 240. (A test's DEADSTATION_RESOLUTION comes first.)
-// The headlights in the world's shaders: this game's own, in place of the SDK's plain ones
+// The headlights in the world's shaders: this game's own, in place of the SDK's plain ones (the resolution is the SDK's: the
+// screen's own, VRAM at twice the PlayStation's)
 extern "C" void deadstation_module_start(void)
 {
 	const DeadstationWorldShaders shaders = { world_vert, sizeof(world_vert), world_lit_vert, sizeof(world_lit_vert), world_lit_frag, sizeof(world_lit_frag), world_edge_lit_frag, sizeof(world_edge_lit_frag) };
 	deadstation_world_shaders(&shaders);
-}
-
-extern "C" void deadstation_module_setting(const char *key, const char *value)
-{
-	if (std::strcmp(key, "scale") != 0)
-		return;
-	setenv("DEADSTATION_RESOLUTION", value, 0);
-	if (std::strcmp(getenv("DEADSTATION_RESOLUTION"), "320") != 0)
-		setenv("PSX_INTERNAL_RESOLUTION", "480", 0);
 }
